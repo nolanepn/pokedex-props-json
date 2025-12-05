@@ -1,0 +1,26 @@
+[
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "type": "Électrique",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+  },
+  {
+    "id": 4,
+    "name": "Salamèche",
+    "type": "Feu",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"
+  },
+  {
+    "id": 7,
+    "name": "Carapuce",
+    "type": "Eau",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png"
+  },
+  {
+    "id": 1,
+    "name": "Bulbizarre",
+    "type": "Plante",
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+  }
+]
